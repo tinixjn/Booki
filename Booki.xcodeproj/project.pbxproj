@@ -112,8 +112,6 @@
 				C18ED9B730E033AD0053F36F /* App */,
 				C18ED9B330E033970053F36F /* Core */,
 				C18ED9B130E033970053F36F /* Models */,
-				C18ED96B30E025BE0053F36F /* BookiApp.swift */,
-				C18ED96D30E025BE0053F36F /* ContentView.swift */,
 				C18ED96F30E025C50053F36F /* Assets.xcassets */,
 				C18ED97130E025C50053F36F /* Preview Content */,
 			);
@@ -164,6 +162,7 @@
 		C18ED9B730E033AD0053F36F /* App */ = {
 			isa = PBXGroup;
 			children = (
+				C18ED96B30E025BE0053F36F /* BookiApp.swift */,
 				C18ED9B830E033AD0053F36F /* .gitkeep */,
 			);
 			path = App;
@@ -172,6 +171,7 @@
 		C18ED9BA30E033D10053F36F /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				C18ED96D30E025BE0053F36F /* ContentView.swift */,
 				C18ED9BB30E033D10053F36F /* .gitkeep */,
 			);
 			path = Views;
