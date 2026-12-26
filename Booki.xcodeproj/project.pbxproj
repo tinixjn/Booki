@@ -14,6 +14,12 @@
 		C18ED97D30E025C60053F36F /* BookiTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C18ED97C30E025C60053F36F /* BookiTests.swift */; };
 		C18ED98730E025C60053F36F /* BookiUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C18ED98630E025C60053F36F /* BookiUITests.swift */; };
 		C18ED98930E025C60053F36F /* BookiUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C18ED98830E025C60053F36F /* BookiUITestsLaunchTests.swift */; };
+		C18ED9B530E033980053F36F /* .gitkeep in Resources */ = {isa = PBXBuildFile; fileRef = C18ED9B230E033970053F36F /* .gitkeep */; };
+		C18ED9B630E033980053F36F /* .gitkeep in Resources */ = {isa = PBXBuildFile; fileRef = C18ED9B430E033970053F36F /* .gitkeep */; };
+		C18ED9B930E033AD0053F36F /* .gitkeep in Resources */ = {isa = PBXBuildFile; fileRef = C18ED9B830E033AD0053F36F /* .gitkeep */; };
+		C18ED9C030E033D10053F36F /* .gitkeep in Resources */ = {isa = PBXBuildFile; fileRef = C18ED9BB30E033D10053F36F /* .gitkeep */; };
+		C18ED9C130E033D10053F36F /* .gitkeep in Resources */ = {isa = PBXBuildFile; fileRef = C18ED9BD30E033D10053F36F /* .gitkeep */; };
+		C18ED9C230E033D10053F36F /* .gitkeep in Resources */ = {isa = PBXBuildFile; fileRef = C18ED9BF30E033D10053F36F /* .gitkeep */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +50,12 @@
 		C18ED98230E025C60053F36F /* BookiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BookiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C18ED98630E025C60053F36F /* BookiUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookiUITests.swift; sourceTree = "<group>"; };
 		C18ED98830E025C60053F36F /* BookiUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookiUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		C18ED9B230E033970053F36F /* .gitkeep */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitkeep; sourceTree = "<group>"; };
+		C18ED9B430E033970053F36F /* .gitkeep */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitkeep; sourceTree = "<group>"; };
+		C18ED9B830E033AD0053F36F /* .gitkeep */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitkeep; sourceTree = "<group>"; };
+		C18ED9BB30E033D10053F36F /* .gitkeep */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitkeep; sourceTree = "<group>"; };
+		C18ED9BD30E033D10053F36F /* .gitkeep */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitkeep; sourceTree = "<group>"; };
+		C18ED9BF30E033D10053F36F /* .gitkeep */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitkeep; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -94,6 +106,12 @@
 		C18ED96A30E025BE0053F36F /* Booki */ = {
 			isa = PBXGroup;
 			children = (
+				C18ED9BC30E033D10053F36F /* Resources */,
+				C18ED9BE30E033D10053F36F /* ViewModels */,
+				C18ED9BA30E033D10053F36F /* Views */,
+				C18ED9B730E033AD0053F36F /* App */,
+				C18ED9B330E033970053F36F /* Core */,
+				C18ED9B130E033970053F36F /* Models */,
 				C18ED96B30E025BE0053F36F /* BookiApp.swift */,
 				C18ED96D30E025BE0053F36F /* ContentView.swift */,
 				C18ED96F30E025C50053F36F /* Assets.xcassets */,
@@ -125,6 +143,54 @@
 				C18ED98830E025C60053F36F /* BookiUITestsLaunchTests.swift */,
 			);
 			path = BookiUITests;
+			sourceTree = "<group>";
+		};
+		C18ED9B130E033970053F36F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C18ED9B230E033970053F36F /* .gitkeep */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C18ED9B330E033970053F36F /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				C18ED9B430E033970053F36F /* .gitkeep */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		C18ED9B730E033AD0053F36F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C18ED9B830E033AD0053F36F /* .gitkeep */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C18ED9BA30E033D10053F36F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C18ED9BB30E033D10053F36F /* .gitkeep */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C18ED9BC30E033D10053F36F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C18ED9BD30E033D10053F36F /* .gitkeep */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C18ED9BE30E033D10053F36F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				C18ED9BF30E033D10053F36F /* .gitkeep */,
+			);
+			path = ViewModels;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -231,8 +297,14 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C18ED9B530E033980053F36F /* .gitkeep in Resources */,
 				C18ED97330E025C50053F36F /* Preview Assets.xcassets in Resources */,
+				C18ED9B930E033AD0053F36F /* .gitkeep in Resources */,
+				C18ED9C030E033D10053F36F /* .gitkeep in Resources */,
 				C18ED97030E025C50053F36F /* Assets.xcassets in Resources */,
+				C18ED9B630E033980053F36F /* .gitkeep in Resources */,
+				C18ED9C130E033D10053F36F /* .gitkeep in Resources */,
+				C18ED9C230E033D10053F36F /* .gitkeep in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
